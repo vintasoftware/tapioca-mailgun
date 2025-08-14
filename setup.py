@@ -20,7 +20,7 @@ except (IOError, ImportError):
 
 package = 'tapioca_mailgun'
 requirements = [
-    'tapioca-wrapper<2',
+    'tapioca-wrapper<2.3.0',
 
 ]
 test_requirements = [
